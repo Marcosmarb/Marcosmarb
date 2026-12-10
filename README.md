@@ -4,6 +4,10 @@ Final-year Computer Engineering student at the University of Alicante (Spain), f
 
 Right now I'm building **[argus-perception](https://github.com/Marcosmarb/argus-perception)**, a ROS 2 pipeline that detects and tracks targets in aerial drone video (YOLO + ByteTrack on VisDrone).
 
+## Demo
+https://github.com/user-attachments/assets/8d5daf9d-20a2-4174-9c60-6c4d232a74ef
+
+
 Before that I was the sole developer of a PHP web app used by around 50 businesses, built RAG systems and automations for 17 clients as a freelancer, and migrated a production database to PostgreSQL for an EU research project.
 
 - Languages: Python, C++, PHP, JavaScript, SQL
